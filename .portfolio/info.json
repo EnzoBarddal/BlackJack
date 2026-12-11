@@ -1,0 +1,6 @@
+{
+  "nome": "Blackjack Simulator & CSV Exporter",
+  "resumo": "Simulates a BlackJack game, transforms some of the data into a .csv where you can do your own analysis",
+  "tecnologias": ["Java", "CSV", "Data Analysis", "R", "Python"],
+  "video": "demo.mp4"
+}
