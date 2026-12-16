@@ -1,0 +1,1001 @@
+Rodada;Aposta;Pontos Jogador;Pontos Mesa; Resultado;Saldo Final
+1;250;19;21;Perdeu;250
+2;250;16;19;Perdeu;0
+3;250;20;21;Perdeu;-250
+4;250;17;20;Perdeu;-500
+5;250;18;17;ganhou;-250
+6;250;20;22;Ganhou(Dealer estourou);0
+7;250;20;25;Ganhou(Dealer estourou);250
+8;250;21;26;Ganhou(Dealer estourou);500
+9;250;23;20;Perdeu (estourou);250
+10;250;21;20;BLACKJACK;625
+11;250;19;24;Ganhou(Dealer estourou);875
+12;250;19;19;Empate;875
+13;250;17;21;Perdeu;625
+14;250;16;26;Ganhou(Dealer estourou);875
+15;250;17;19;Perdeu;625
+16;250;20;20;Empate;625
+17;250;25;12;Perdeu (estourou);375
+18;250;17;17;Empate;375
+19;250;24;14;Perdeu (estourou);125
+20;250;16;20;Perdeu;-125
+21;250;20;17;ganhou;125
+22;250;18;17;ganhou;375
+23;250;17;21;Perdeu;125
+24;250;21;21;Empate;125
+25;250;16;21;Perdeu;-125
+26;250;21;20;BLACKJACK;250
+27;250;18;17;ganhou;500
+28;250;20;21;Perdeu;250
+29;250;18;19;Perdeu;0
+30;250;16;21;Perdeu;-250
+31;250;18;20;Perdeu;-500
+32;250;24;19;Perdeu (estourou);-750
+33;250;20;26;Ganhou(Dealer estourou);-500
+34;250;20;22;Ganhou(Dealer estourou);-250
+35;250;21;19;BLACKJACK;125
+36;250;17;26;Ganhou(Dealer estourou);375
+37;250;17;17;Empate;375
+38;250;16;20;Perdeu;125
+39;250;16;19;Perdeu;-125
+40;250;18;22;Ganhou(Dealer estourou);125
+41;250;22;14;Perdeu (estourou);-125
+42;250;21;17;BLACKJACK;250
+43;250;20;18;ganhou;500
+44;250;23;13;Perdeu (estourou);250
+45;250;20;24;Ganhou(Dealer estourou);500
+46;250;20;17;ganhou;750
+47;250;19;18;ganhou;1000
+48;250;24;18;Perdeu (estourou);750
+49;250;20;25;Ganhou(Dealer estourou);1000
+50;250;18;17;ganhou;1250
+51;250;16;22;Ganhou(Dealer estourou);1500
+52;250;16;24;Ganhou(Dealer estourou);1750
+53;250;22;14;Perdeu (estourou);1500
+54;250;19;18;ganhou;1750
+55;250;21;17;BLACKJACK;2125
+56;250;17;22;Ganhou(Dealer estourou);2375
+57;250;19;23;Ganhou(Dealer estourou);2625
+58;250;20;24;Ganhou(Dealer estourou);2875
+59;250;16;26;Ganhou(Dealer estourou);3125
+60;250;18;21;Perdeu;2875
+61;250;17;24;Ganhou(Dealer estourou);3125
+62;250;17;18;Perdeu;2875
+63;250;24;14;Perdeu (estourou);2625
+64;250;21;24;Ganhou(Dealer estourou);2875
+65;250;19;23;Ganhou(Dealer estourou);3125
+66;250;17;18;Perdeu;2875
+67;250;25;21;Perdeu (estourou);2625
+68;250;22;15;Perdeu (estourou);2375
+69;250;25;15;Perdeu (estourou);2125
+70;250;20;21;Perdeu;1875
+71;250;21;21;Empate;1875
+72;250;24;12;Perdeu (estourou);1625
+73;250;21;21;Empate;1625
+74;250;16;23;Ganhou(Dealer estourou);1875
+75;250;20;21;Perdeu;1625
+76;250;16;18;Perdeu;1375
+77;250;20;23;Ganhou(Dealer estourou);1625
+78;250;21;22;Ganhou(Dealer estourou);1875
+79;250;19;25;Ganhou(Dealer estourou);2125
+80;250;20;19;ganhou;2375
+81;250;16;20;Perdeu;2125
+82;250;24;8;Perdeu (estourou);1875
+83;250;17;24;Ganhou(Dealer estourou);2125
+84;250;16;20;Perdeu;1875
+85;250;16;17;Perdeu;1625
+86;250;19;20;Perdeu;1375
+87;250;18;20;Perdeu;1125
+88;250;25;17;Perdeu (estourou);875
+89;250;20;21;Perdeu;625
+90;250;23;21;Perdeu (estourou);375
+91;250;20;19;ganhou;625
+92;250;19;25;Ganhou(Dealer estourou);875
+93;250;20;20;Empate;875
+94;250;24;20;Perdeu (estourou);625
+95;250;23;12;Perdeu (estourou);375
+96;250;23;15;Perdeu (estourou);125
+97;250;16;17;Perdeu;-125
+98;250;16;17;Perdeu;-375
+99;250;21;23;Ganhou(Dealer estourou);-125
+100;250;16;19;Perdeu;-375
+101;250;20;23;Ganhou(Dealer estourou);-125
+102;250;19;21;Perdeu;-375
+103;250;17;20;Perdeu;-625
+104;250;18;23;Ganhou(Dealer estourou);-375
+105;250;23;19;Perdeu (estourou);-625
+106;250;19;25;Ganhou(Dealer estourou);-375
+107;250;20;20;Empate;-375
+108;250;18;19;Perdeu;-625
+109;250;18;24;Ganhou(Dealer estourou);-375
+110;250;16;20;Perdeu;-625
+111;250;23;15;Perdeu (estourou);-875
+112;250;20;22;Ganhou(Dealer estourou);-625
+113;250;20;18;ganhou;-375
+114;250;17;17;Empate;-375
+115;250;18;19;Perdeu;-625
+116;250;19;18;ganhou;-375
+117;250;17;18;Perdeu;-625
+118;250;18;18;Empate;-625
+119;250;16;21;Perdeu;-875
+120;250;22;20;Perdeu (estourou);-1125
+121;250;19;19;Empate;-1125
+122;250;22;17;Perdeu (estourou);-1375
+123;250;17;22;Ganhou(Dealer estourou);-1125
+124;250;25;15;Perdeu (estourou);-1375
+125;250;22;18;Perdeu (estourou);-1625
+126;250;20;26;Ganhou(Dealer estourou);-1375
+127;250;16;18;Perdeu;-1625
+128;250;22;12;Perdeu (estourou);-1875
+129;250;16;20;Perdeu;-2125
+130;250;23;14;Perdeu (estourou);-2375
+131;250;23;18;Perdeu (estourou);-2625
+132;250;17;19;Perdeu;-2875
+133;250;21;26;Ganhou(Dealer estourou);-2625
+134;250;16;21;Perdeu;-2875
+135;250;21;21;Empate;-2875
+136;250;17;18;Perdeu;-3125
+137;250;25;8;Perdeu (estourou);-3375
+138;250;25;13;Perdeu (estourou);-3625
+139;250;20;18;ganhou;-3375
+140;250;16;20;Perdeu;-3625
+141;250;17;21;Perdeu;-3875
+142;250;22;18;Perdeu (estourou);-4125
+143;250;20;21;Perdeu;-4375
+144;250;24;16;Perdeu (estourou);-4625
+145;250;16;18;Perdeu;-4875
+146;250;20;20;Empate;-4875
+147;250;25;8;Perdeu (estourou);-5125
+148;250;22;15;Perdeu (estourou);-5375
+149;250;20;19;ganhou;-5125
+150;250;19;19;Empate;-5125
+151;250;21;17;BLACKJACK;-4750
+152;250;20;26;Ganhou(Dealer estourou);-4500
+153;250;17;20;Perdeu;-4750
+154;250;19;19;Empate;-4750
+155;250;21;18;BLACKJACK;-4375
+156;250;21;22;Ganhou(Dealer estourou);-4125
+157;250;17;18;Perdeu;-4375
+158;250;18;19;Perdeu;-4625
+159;250;22;16;Perdeu (estourou);-4875
+160;250;22;6;Perdeu (estourou);-5125
+161;250;19;20;Perdeu;-5375
+162;250;23;18;Perdeu (estourou);-5625
+163;250;24;16;Perdeu (estourou);-5875
+164;250;22;9;Perdeu (estourou);-6125
+165;250;16;22;Ganhou(Dealer estourou);-5875
+166;250;20;18;ganhou;-5625
+167;250;25;9;Perdeu (estourou);-5875
+168;250;21;18;BLACKJACK;-5500
+169;250;19;21;Perdeu;-5750
+170;250;19;19;Empate;-5750
+171;250;24;15;Perdeu (estourou);-6000
+172;250;17;20;Perdeu;-6250
+173;250;23;10;Perdeu (estourou);-6500
+174;250;21;24;Ganhou(Dealer estourou);-6250
+175;250;18;21;Perdeu;-6500
+176;250;17;20;Perdeu;-6750
+177;250;22;14;Perdeu (estourou);-7000
+178;250;22;15;Perdeu (estourou);-7250
+179;250;17;18;Perdeu;-7500
+180;250;16;18;Perdeu;-7750
+181;250;21;21;Empate;-7750
+182;250;18;18;Empate;-7750
+183;250;19;23;Ganhou(Dealer estourou);-7500
+184;250;20;18;ganhou;-7250
+185;250;16;18;Perdeu;-7500
+186;250;19;17;ganhou;-7250
+187;250;22;15;Perdeu (estourou);-7500
+188;250;21;20;BLACKJACK;-7125
+189;250;24;11;Perdeu (estourou);-7375
+190;250;24;18;Perdeu (estourou);-7625
+191;250;23;12;Perdeu (estourou);-7875
+192;250;20;23;Ganhou(Dealer estourou);-7625
+193;250;17;19;Perdeu;-7875
+194;250;20;17;ganhou;-7625
+195;250;21;20;BLACKJACK;-7250
+196;250;23;17;Perdeu (estourou);-7500
+197;250;21;20;BLACKJACK;-7125
+198;250;24;11;Perdeu (estourou);-7375
+199;250;20;17;ganhou;-7125
+200;250;20;17;ganhou;-6875
+201;250;17;21;Perdeu;-7125
+202;250;19;17;ganhou;-6875
+203;250;19;21;Perdeu;-7125
+204;250;18;18;Empate;-7125
+205;250;20;21;Perdeu;-7375
+206;250;22;19;Perdeu (estourou);-7625
+207;250;16;17;Perdeu;-7875
+208;250;24;20;Perdeu (estourou);-8125
+209;250;17;23;Ganhou(Dealer estourou);-7875
+210;250;20;20;Empate;-7875
+211;250;22;9;Perdeu (estourou);-8125
+212;250;20;17;ganhou;-7875
+213;250;20;18;ganhou;-7625
+214;250;16;23;Ganhou(Dealer estourou);-7375
+215;250;20;18;ganhou;-7125
+216;250;16;17;Perdeu;-7375
+217;250;16;18;Perdeu;-7625
+218;250;19;20;Perdeu;-7875
+219;250;17;20;Perdeu;-8125
+220;250;20;22;Ganhou(Dealer estourou);-7875
+221;250;17;23;Ganhou(Dealer estourou);-7625
+222;250;21;21;Empate;-7625
+223;250;19;17;ganhou;-7375
+224;250;23;6;Perdeu (estourou);-7625
+225;250;21;18;BLACKJACK;-7250
+226;250;18;19;Perdeu;-7500
+227;250;17;23;Ganhou(Dealer estourou);-7250
+228;250;20;19;ganhou;-7000
+229;250;17;24;Ganhou(Dealer estourou);-6750
+230;250;21;17;BLACKJACK;-6375
+231;250;17;19;Perdeu;-6625
+232;250;21;18;BLACKJACK;-6250
+233;250;22;8;Perdeu (estourou);-6500
+234;250;17;20;Perdeu;-6750
+235;250;23;14;Perdeu (estourou);-7000
+236;250;17;18;Perdeu;-7250
+237;250;17;20;Perdeu;-7500
+238;250;21;23;Ganhou(Dealer estourou);-7250
+239;250;19;21;Perdeu;-7500
+240;250;17;19;Perdeu;-7750
+241;250;19;18;ganhou;-7500
+242;250;17;23;Ganhou(Dealer estourou);-7250
+243;250;16;21;Perdeu;-7500
+244;250;21;19;BLACKJACK;-7125
+245;250;19;18;ganhou;-6875
+246;250;25;17;Perdeu (estourou);-7125
+247;250;21;26;Ganhou(Dealer estourou);-6875
+248;250;22;21;Perdeu (estourou);-7125
+249;250;21;19;BLACKJACK;-6750
+250;250;23;14;Perdeu (estourou);-7000
+251;250;17;18;Perdeu;-7250
+252;250;25;15;Perdeu (estourou);-7500
+253;250;18;18;Empate;-7500
+254;250;19;17;ganhou;-7250
+255;250;22;16;Perdeu (estourou);-7500
+256;250;17;19;Perdeu;-7750
+257;250;22;14;Perdeu (estourou);-8000
+258;250;17;17;Empate;-8000
+259;250;23;16;Perdeu (estourou);-8250
+260;250;17;22;Ganhou(Dealer estourou);-8000
+261;250;19;23;Ganhou(Dealer estourou);-7750
+262;250;17;19;Perdeu;-8000
+263;250;17;18;Perdeu;-8250
+264;250;21;20;BLACKJACK;-7875
+265;250;24;8;Perdeu (estourou);-8125
+266;250;24;20;Perdeu (estourou);-8375
+267;250;20;20;Empate;-8375
+268;250;24;14;Perdeu (estourou);-8625
+269;250;16;19;Perdeu;-8875
+270;250;20;20;Empate;-8875
+271;250;16;20;Perdeu;-9125
+272;250;17;20;Perdeu;-9375
+273;250;20;21;Perdeu;-9625
+274;250;24;17;Perdeu (estourou);-9875
+275;250;21;20;BLACKJACK;-9500
+276;250;23;16;Perdeu (estourou);-9750
+277;250;18;17;ganhou;-9500
+278;250;21;26;Ganhou(Dealer estourou);-9250
+279;250;18;25;Ganhou(Dealer estourou);-9000
+280;250;20;20;Empate;-9000
+281;250;18;18;Empate;-9000
+282;250;23;17;Perdeu (estourou);-9250
+283;250;17;22;Ganhou(Dealer estourou);-9000
+284;250;22;18;Perdeu (estourou);-9250
+285;250;16;17;Perdeu;-9500
+286;250;20;17;ganhou;-9250
+287;250;19;22;Ganhou(Dealer estourou);-9000
+288;250;16;20;Perdeu;-9250
+289;250;20;17;ganhou;-9000
+290;250;21;21;Empate;-9000
+291;250;17;26;Ganhou(Dealer estourou);-8750
+292;250;20;26;Ganhou(Dealer estourou);-8500
+293;250;19;18;ganhou;-8250
+294;250;16;17;Perdeu;-8500
+295;250;20;17;ganhou;-8250
+296;250;24;8;Perdeu (estourou);-8500
+297;250;19;18;ganhou;-8250
+298;250;17;18;Perdeu;-8500
+299;250;18;24;Ganhou(Dealer estourou);-8250
+300;250;25;8;Perdeu (estourou);-8500
+301;250;18;23;Ganhou(Dealer estourou);-8250
+302;250;21;22;Ganhou(Dealer estourou);-8000
+303;250;21;17;BLACKJACK;-7625
+304;250;16;18;Perdeu;-7875
+305;250;21;19;BLACKJACK;-7500
+306;250;21;17;BLACKJACK;-7125
+307;250;16;20;Perdeu;-7375
+308;250;17;17;Empate;-7375
+309;250;18;23;Ganhou(Dealer estourou);-7125
+310;250;19;21;Perdeu;-7375
+311;250;21;21;Empate;-7375
+312;250;18;20;Perdeu;-7625
+313;250;20;22;Ganhou(Dealer estourou);-7375
+314;250;20;19;ganhou;-7125
+315;250;21;19;BLACKJACK;-6750
+316;250;19;20;Perdeu;-7000
+317;250;24;9;Perdeu (estourou);-7250
+318;250;20;19;ganhou;-7000
+319;250;16;22;Ganhou(Dealer estourou);-6750
+320;250;23;17;Perdeu (estourou);-7000
+321;250;21;24;Ganhou(Dealer estourou);-6750
+322;250;21;18;BLACKJACK;-6375
+323;250;17;22;Ganhou(Dealer estourou);-6125
+324;250;17;25;Ganhou(Dealer estourou);-5875
+325;250;24;6;Perdeu (estourou);-6125
+326;250;17;24;Ganhou(Dealer estourou);-5875
+327;250;17;22;Ganhou(Dealer estourou);-5625
+328;250;20;19;ganhou;-5375
+329;250;18;23;Ganhou(Dealer estourou);-5125
+330;250;16;20;Perdeu;-5375
+331;250;16;20;Perdeu;-5625
+332;250;24;13;Perdeu (estourou);-5875
+333;250;23;21;Perdeu (estourou);-6125
+334;250;24;15;Perdeu (estourou);-6375
+335;250;18;19;Perdeu;-6625
+336;250;21;19;BLACKJACK;-6250
+337;250;18;20;Perdeu;-6500
+338;250;19;18;ganhou;-6250
+339;250;17;20;Perdeu;-6500
+340;250;17;20;Perdeu;-6750
+341;250;17;20;Perdeu;-7000
+342;250;17;18;Perdeu;-7250
+343;250;20;17;ganhou;-7000
+344;250;19;20;Perdeu;-7250
+345;250;23;17;Perdeu (estourou);-7500
+346;250;20;21;Perdeu;-7750
+347;250;17;19;Perdeu;-8000
+348;250;22;15;Perdeu (estourou);-8250
+349;250;17;20;Perdeu;-8500
+350;250;18;24;Ganhou(Dealer estourou);-8250
+351;250;17;26;Ganhou(Dealer estourou);-8000
+352;250;19;21;Perdeu;-8250
+353;250;23;12;Perdeu (estourou);-8500
+354;250;18;20;Perdeu;-8750
+355;250;17;17;Empate;-8750
+356;250;16;22;Ganhou(Dealer estourou);-8500
+357;250;16;20;Perdeu;-8750
+358;250;23;9;Perdeu (estourou);-9000
+359;250;19;20;Perdeu;-9250
+360;250;20;22;Ganhou(Dealer estourou);-9000
+361;250;21;17;BLACKJACK;-8625
+362;250;21;19;BLACKJACK;-8250
+363;250;19;20;Perdeu;-8500
+364;250;17;24;Ganhou(Dealer estourou);-8250
+365;250;22;10;Perdeu (estourou);-8500
+366;250;21;22;Ganhou(Dealer estourou);-8250
+367;250;16;22;Ganhou(Dealer estourou);-8000
+368;250;17;22;Ganhou(Dealer estourou);-7750
+369;250;17;20;Perdeu;-8000
+370;250;21;18;BLACKJACK;-7625
+371;250;16;25;Ganhou(Dealer estourou);-7375
+372;250;16;17;Perdeu;-7625
+373;250;17;23;Ganhou(Dealer estourou);-7375
+374;250;17;21;Perdeu;-7625
+375;250;18;18;Empate;-7625
+376;250;17;22;Ganhou(Dealer estourou);-7375
+377;250;16;18;Perdeu;-7625
+378;250;21;17;BLACKJACK;-7250
+379;250;16;18;Perdeu;-7500
+380;250;17;17;Empate;-7500
+381;250;16;17;Perdeu;-7750
+382;250;18;19;Perdeu;-8000
+383;250;20;25;Ganhou(Dealer estourou);-7750
+384;250;16;17;Perdeu;-8000
+385;250;16;18;Perdeu;-8250
+386;250;18;21;Perdeu;-8500
+387;250;19;19;Empate;-8500
+388;250;17;19;Perdeu;-8750
+389;250;18;22;Ganhou(Dealer estourou);-8500
+390;250;17;26;Ganhou(Dealer estourou);-8250
+391;250;20;19;ganhou;-8000
+392;250;19;20;Perdeu;-8250
+393;250;20;19;ganhou;-8000
+394;250;24;7;Perdeu (estourou);-8250
+395;250;22;12;Perdeu (estourou);-8500
+396;250;20;19;ganhou;-8250
+397;250;19;17;ganhou;-8000
+398;250;21;20;BLACKJACK;-7625
+399;250;21;17;BLACKJACK;-7250
+400;250;24;20;Perdeu (estourou);-7500
+401;250;20;17;ganhou;-7250
+402;250;25;10;Perdeu (estourou);-7500
+403;250;20;22;Ganhou(Dealer estourou);-7250
+404;250;25;8;Perdeu (estourou);-7500
+405;250;24;18;Perdeu (estourou);-7750
+406;250;23;20;Perdeu (estourou);-8000
+407;250;19;17;ganhou;-7750
+408;250;25;11;Perdeu (estourou);-8000
+409;250;20;18;ganhou;-7750
+410;250;24;16;Perdeu (estourou);-8000
+411;250;23;13;Perdeu (estourou);-8250
+412;250;21;25;Ganhou(Dealer estourou);-8000
+413;250;16;17;Perdeu;-8250
+414;250;22;12;Perdeu (estourou);-8500
+415;250;17;20;Perdeu;-8750
+416;250;20;25;Ganhou(Dealer estourou);-8500
+417;250;20;23;Ganhou(Dealer estourou);-8250
+418;250;22;13;Perdeu (estourou);-8500
+419;250;17;18;Perdeu;-8750
+420;250;17;18;Perdeu;-9000
+421;250;21;23;Ganhou(Dealer estourou);-8750
+422;250;20;20;Empate;-8750
+423;250;19;23;Ganhou(Dealer estourou);-8500
+424;250;16;18;Perdeu;-8750
+425;250;24;17;Perdeu (estourou);-9000
+426;250;18;18;Empate;-9000
+427;250;16;25;Ganhou(Dealer estourou);-8750
+428;250;24;10;Perdeu (estourou);-9000
+429;250;22;14;Perdeu (estourou);-9250
+430;250;20;21;Perdeu;-9500
+431;250;16;20;Perdeu;-9750
+432;250;23;6;Perdeu (estourou);-10000
+433;250;20;17;ganhou;-9750
+434;250;19;22;Ganhou(Dealer estourou);-9500
+435;250;18;25;Ganhou(Dealer estourou);-9250
+436;250;16;20;Perdeu;-9500
+437;250;20;19;ganhou;-9250
+438;250;18;19;Perdeu;-9500
+439;250;21;21;Empate;-9500
+440;250;16;21;Perdeu;-9750
+441;250;20;20;Empate;-9750
+442;250;19;24;Ganhou(Dealer estourou);-9500
+443;250;20;23;Ganhou(Dealer estourou);-9250
+444;250;16;20;Perdeu;-9500
+445;250;18;24;Ganhou(Dealer estourou);-9250
+446;250;22;16;Perdeu (estourou);-9500
+447;250;21;26;Ganhou(Dealer estourou);-9250
+448;250;16;17;Perdeu;-9500
+449;250;22;14;Perdeu (estourou);-9750
+450;250;17;18;Perdeu;-10000
+451;250;24;18;Perdeu (estourou);-10250
+452;250;16;18;Perdeu;-10500
+453;250;22;12;Perdeu (estourou);-10750
+454;250;20;24;Ganhou(Dealer estourou);-10500
+455;250;22;16;Perdeu (estourou);-10750
+456;250;20;21;Perdeu;-11000
+457;250;18;19;Perdeu;-11250
+458;250;17;21;Perdeu;-11500
+459;250;20;17;ganhou;-11250
+460;250;20;19;ganhou;-11000
+461;250;21;19;BLACKJACK;-10625
+462;250;18;21;Perdeu;-10875
+463;250;16;22;Ganhou(Dealer estourou);-10625
+464;250;16;18;Perdeu;-10875
+465;250;17;25;Ganhou(Dealer estourou);-10625
+466;250;18;24;Ganhou(Dealer estourou);-10375
+467;250;17;18;Perdeu;-10625
+468;250;23;13;Perdeu (estourou);-10875
+469;250;22;16;Perdeu (estourou);-11125
+470;250;17;20;Perdeu;-11375
+471;250;22;20;Perdeu (estourou);-11625
+472;250;16;20;Perdeu;-11875
+473;250;17;20;Perdeu;-12125
+474;250;16;23;Ganhou(Dealer estourou);-11875
+475;250;17;19;Perdeu;-12125
+476;250;16;20;Perdeu;-12375
+477;250;18;24;Ganhou(Dealer estourou);-12125
+478;250;20;21;Perdeu;-12375
+479;250;20;21;Perdeu;-12625
+480;250;22;21;Perdeu (estourou);-12875
+481;250;18;21;Perdeu;-13125
+482;250;19;17;ganhou;-12875
+483;250;25;11;Perdeu (estourou);-13125
+484;250;16;21;Perdeu;-13375
+485;250;21;20;BLACKJACK;-13000
+486;250;19;22;Ganhou(Dealer estourou);-12750
+487;250;25;6;Perdeu (estourou);-13000
+488;250;17;22;Ganhou(Dealer estourou);-12750
+489;250;21;21;Empate;-12750
+490;250;21;25;Ganhou(Dealer estourou);-12500
+491;250;22;21;Perdeu (estourou);-12750
+492;250;17;17;Empate;-12750
+493;250;23;17;Perdeu (estourou);-13000
+494;250;25;13;Perdeu (estourou);-13250
+495;250;17;20;Perdeu;-13500
+496;250;20;17;ganhou;-13250
+497;250;22;13;Perdeu (estourou);-13500
+498;250;16;18;Perdeu;-13750
+499;250;19;19;Empate;-13750
+500;250;18;18;Empate;-13750
+501;250;21;22;Ganhou(Dealer estourou);-13500
+502;250;19;23;Ganhou(Dealer estourou);-13250
+503;250;22;20;Perdeu (estourou);-13500
+504;250;23;13;Perdeu (estourou);-13750
+505;250;19;24;Ganhou(Dealer estourou);-13500
+506;250;17;18;Perdeu;-13750
+507;250;16;21;Perdeu;-14000
+508;250;21;20;BLACKJACK;-13625
+509;250;20;21;Perdeu;-13875
+510;250;16;21;Perdeu;-14125
+511;250;24;18;Perdeu (estourou);-14375
+512;250;21;21;Empate;-14375
+513;250;24;16;Perdeu (estourou);-14625
+514;250;17;19;Perdeu;-14875
+515;250;18;20;Perdeu;-15125
+516;250;17;18;Perdeu;-15375
+517;250;22;16;Perdeu (estourou);-15625
+518;250;17;20;Perdeu;-15875
+519;250;22;10;Perdeu (estourou);-16125
+520;250;17;17;Empate;-16125
+521;250;23;18;Perdeu (estourou);-16375
+522;250;16;24;Ganhou(Dealer estourou);-16125
+523;250;21;21;Empate;-16125
+524;250;20;18;ganhou;-15875
+525;250;20;20;Empate;-15875
+526;250;21;17;BLACKJACK;-15500
+527;250;21;25;Ganhou(Dealer estourou);-15250
+528;250;19;20;Perdeu;-15500
+529;250;21;19;BLACKJACK;-15125
+530;250;20;20;Empate;-15125
+531;250;16;26;Ganhou(Dealer estourou);-14875
+532;250;16;24;Ganhou(Dealer estourou);-14625
+533;250;18;21;Perdeu;-14875
+534;250;18;17;ganhou;-14625
+535;250;18;19;Perdeu;-14875
+536;250;19;23;Ganhou(Dealer estourou);-14625
+537;250;22;16;Perdeu (estourou);-14875
+538;250;24;6;Perdeu (estourou);-15125
+539;250;21;18;BLACKJACK;-14750
+540;250;16;21;Perdeu;-15000
+541;250;20;20;Empate;-15000
+542;250;17;17;Empate;-15000
+543;250;21;18;BLACKJACK;-14625
+544;250;23;12;Perdeu (estourou);-14875
+545;250;20;21;Perdeu;-15125
+546;250;21;22;Ganhou(Dealer estourou);-14875
+547;250;20;17;ganhou;-14625
+548;250;17;18;Perdeu;-14875
+549;250;19;21;Perdeu;-15125
+550;250;20;21;Perdeu;-15375
+551;250;16;18;Perdeu;-15625
+552;250;20;19;ganhou;-15375
+553;250;21;20;BLACKJACK;-15000
+554;250;23;20;Perdeu (estourou);-15250
+555;250;19;25;Ganhou(Dealer estourou);-15000
+556;250;20;17;ganhou;-14750
+557;250;17;17;Empate;-14750
+558;250;22;20;Perdeu (estourou);-15000
+559;250;17;21;Perdeu;-15250
+560;250;18;18;Empate;-15250
+561;250;20;24;Ganhou(Dealer estourou);-15000
+562;250;17;25;Ganhou(Dealer estourou);-14750
+563;250;16;19;Perdeu;-15000
+564;250;20;18;ganhou;-14750
+565;250;18;18;Empate;-14750
+566;250;19;18;ganhou;-14500
+567;250;18;18;Empate;-14500
+568;250;21;19;BLACKJACK;-14125
+569;250;19;19;Empate;-14125
+570;250;20;22;Ganhou(Dealer estourou);-13875
+571;250;17;21;Perdeu;-14125
+572;250;19;21;Perdeu;-14375
+573;250;20;19;ganhou;-14125
+574;250;16;23;Ganhou(Dealer estourou);-13875
+575;250;25;16;Perdeu (estourou);-14125
+576;250;20;19;ganhou;-13875
+577;250;16;17;Perdeu;-14125
+578;250;18;18;Empate;-14125
+579;250;18;26;Ganhou(Dealer estourou);-13875
+580;250;18;20;Perdeu;-14125
+581;250;16;26;Ganhou(Dealer estourou);-13875
+582;250;19;19;Empate;-13875
+583;250;20;19;ganhou;-13625
+584;250;19;20;Perdeu;-13875
+585;250;20;17;ganhou;-13625
+586;250;25;15;Perdeu (estourou);-13875
+587;250;17;17;Empate;-13875
+588;250;18;24;Ganhou(Dealer estourou);-13625
+589;250;16;18;Perdeu;-13875
+590;250;17;20;Perdeu;-14125
+591;250;17;19;Perdeu;-14375
+592;250;21;25;Ganhou(Dealer estourou);-14125
+593;250;18;19;Perdeu;-14375
+594;250;19;25;Ganhou(Dealer estourou);-14125
+595;250;20;24;Ganhou(Dealer estourou);-13875
+596;250;20;20;Empate;-13875
+597;250;19;19;Empate;-13875
+598;250;17;18;Perdeu;-14125
+599;250;17;23;Ganhou(Dealer estourou);-13875
+600;250;20;17;ganhou;-13625
+601;250;16;25;Ganhou(Dealer estourou);-13375
+602;250;18;19;Perdeu;-13625
+603;250;18;18;Empate;-13625
+604;250;21;24;Ganhou(Dealer estourou);-13375
+605;250;16;17;Perdeu;-13625
+606;250;25;21;Perdeu (estourou);-13875
+607;250;16;25;Ganhou(Dealer estourou);-13625
+608;250;20;18;ganhou;-13375
+609;250;20;26;Ganhou(Dealer estourou);-13125
+610;250;20;23;Ganhou(Dealer estourou);-12875
+611;250;18;23;Ganhou(Dealer estourou);-12625
+612;250;20;18;ganhou;-12375
+613;250;24;12;Perdeu (estourou);-12625
+614;250;20;21;Perdeu;-12875
+615;250;17;22;Ganhou(Dealer estourou);-12625
+616;250;21;19;BLACKJACK;-12250
+617;250;23;15;Perdeu (estourou);-12500
+618;250;18;18;Empate;-12500
+619;250;18;20;Perdeu;-12750
+620;250;17;22;Ganhou(Dealer estourou);-12500
+621;250;16;19;Perdeu;-12750
+622;250;25;11;Perdeu (estourou);-13000
+623;250;20;20;Empate;-13000
+624;250;17;23;Ganhou(Dealer estourou);-12750
+625;250;21;17;BLACKJACK;-12375
+626;250;21;19;BLACKJACK;-12000
+627;250;19;23;Ganhou(Dealer estourou);-11750
+628;250;19;19;Empate;-11750
+629;250;24;8;Perdeu (estourou);-12000
+630;250;17;21;Perdeu;-12250
+631;250;18;19;Perdeu;-12500
+632;250;19;20;Perdeu;-12750
+633;250;18;18;Empate;-12750
+634;250;18;19;Perdeu;-13000
+635;250;22;13;Perdeu (estourou);-13250
+636;250;18;23;Ganhou(Dealer estourou);-13000
+637;250;20;18;ganhou;-12750
+638;250;24;8;Perdeu (estourou);-13000
+639;250;17;26;Ganhou(Dealer estourou);-12750
+640;250;21;20;BLACKJACK;-12375
+641;250;23;12;Perdeu (estourou);-12625
+642;250;20;22;Ganhou(Dealer estourou);-12375
+643;250;21;24;Ganhou(Dealer estourou);-12125
+644;250;21;20;BLACKJACK;-11750
+645;250;18;22;Ganhou(Dealer estourou);-11500
+646;250;20;18;ganhou;-11250
+647;250;19;19;Empate;-11250
+648;250;19;18;ganhou;-11000
+649;250;20;17;ganhou;-10750
+650;250;17;18;Perdeu;-11000
+651;250;21;18;BLACKJACK;-10625
+652;250;18;20;Perdeu;-10875
+653;250;18;18;Empate;-10875
+654;250;23;5;Perdeu (estourou);-11125
+655;250;18;23;Ganhou(Dealer estourou);-10875
+656;250;18;21;Perdeu;-11125
+657;250;16;19;Perdeu;-11375
+658;250;21;24;Ganhou(Dealer estourou);-11125
+659;250;17;19;Perdeu;-11375
+660;250;20;22;Ganhou(Dealer estourou);-11125
+661;250;19;19;Empate;-11125
+662;250;16;25;Ganhou(Dealer estourou);-10875
+663;250;19;18;ganhou;-10625
+664;250;17;22;Ganhou(Dealer estourou);-10375
+665;250;16;18;Perdeu;-10625
+666;250;21;18;BLACKJACK;-10250
+667;250;20;20;Empate;-10250
+668;250;25;18;Perdeu (estourou);-10500
+669;250;20;23;Ganhou(Dealer estourou);-10250
+670;250;20;23;Ganhou(Dealer estourou);-10000
+671;250;19;21;Perdeu;-10250
+672;250;23;17;Perdeu (estourou);-10500
+673;250;16;26;Ganhou(Dealer estourou);-10250
+674;250;17;18;Perdeu;-10500
+675;250;19;20;Perdeu;-10750
+676;250;16;19;Perdeu;-11000
+677;250;17;17;Empate;-11000
+678;250;18;24;Ganhou(Dealer estourou);-10750
+679;250;22;10;Perdeu (estourou);-11000
+680;250;23;8;Perdeu (estourou);-11250
+681;250;25;13;Perdeu (estourou);-11500
+682;250;19;17;ganhou;-11250
+683;250;25;15;Perdeu (estourou);-11500
+684;250;17;17;Empate;-11500
+685;250;24;13;Perdeu (estourou);-11750
+686;250;21;24;Ganhou(Dealer estourou);-11500
+687;250;21;17;BLACKJACK;-11125
+688;250;16;20;Perdeu;-11375
+689;250;24;13;Perdeu (estourou);-11625
+690;250;20;17;ganhou;-11375
+691;250;19;20;Perdeu;-11625
+692;250;22;15;Perdeu (estourou);-11875
+693;250;20;23;Ganhou(Dealer estourou);-11625
+694;250;19;26;Ganhou(Dealer estourou);-11375
+695;250;23;20;Perdeu (estourou);-11625
+696;250;23;7;Perdeu (estourou);-11875
+697;250;17;18;Perdeu;-12125
+698;250;25;13;Perdeu (estourou);-12375
+699;250;21;20;BLACKJACK;-12000
+700;250;17;21;Perdeu;-12250
+701;250;16;20;Perdeu;-12500
+702;250;16;23;Ganhou(Dealer estourou);-12250
+703;250;23;11;Perdeu (estourou);-12500
+704;250;19;17;ganhou;-12250
+705;250;18;25;Ganhou(Dealer estourou);-12000
+706;250;16;24;Ganhou(Dealer estourou);-11750
+707;250;20;20;Empate;-11750
+708;250;17;24;Ganhou(Dealer estourou);-11500
+709;250;18;24;Ganhou(Dealer estourou);-11250
+710;250;17;21;Perdeu;-11500
+711;250;17;20;Perdeu;-11750
+712;250;17;17;Empate;-11750
+713;250;22;6;Perdeu (estourou);-12000
+714;250;16;20;Perdeu;-12250
+715;250;20;20;Empate;-12250
+716;250;24;13;Perdeu (estourou);-12500
+717;250;20;17;ganhou;-12250
+718;250;23;18;Perdeu (estourou);-12500
+719;250;25;10;Perdeu (estourou);-12750
+720;250;19;17;ganhou;-12500
+721;250;19;17;ganhou;-12250
+722;250;18;22;Ganhou(Dealer estourou);-12000
+723;250;24;17;Perdeu (estourou);-12250
+724;250;16;25;Ganhou(Dealer estourou);-12000
+725;250;17;20;Perdeu;-12250
+726;250;21;19;BLACKJACK;-11875
+727;250;18;20;Perdeu;-12125
+728;250;20;21;Perdeu;-12375
+729;250;16;18;Perdeu;-12625
+730;250;23;17;Perdeu (estourou);-12875
+731;250;20;23;Ganhou(Dealer estourou);-12625
+732;250;20;25;Ganhou(Dealer estourou);-12375
+733;250;16;19;Perdeu;-12625
+734;250;18;18;Empate;-12625
+735;250;21;17;BLACKJACK;-12250
+736;250;21;21;Empate;-12250
+737;250;25;16;Perdeu (estourou);-12500
+738;250;19;17;ganhou;-12250
+739;250;18;22;Ganhou(Dealer estourou);-12000
+740;250;21;17;BLACKJACK;-11625
+741;250;22;14;Perdeu (estourou);-11875
+742;250;22;15;Perdeu (estourou);-12125
+743;250;17;26;Ganhou(Dealer estourou);-11875
+744;250;20;25;Ganhou(Dealer estourou);-11625
+745;250;16;24;Ganhou(Dealer estourou);-11375
+746;250;24;14;Perdeu (estourou);-11625
+747;250;17;17;Empate;-11625
+748;250;20;20;Empate;-11625
+749;250;19;22;Ganhou(Dealer estourou);-11375
+750;250;16;26;Ganhou(Dealer estourou);-11125
+751;250;21;23;Ganhou(Dealer estourou);-10875
+752;250;20;20;Empate;-10875
+753;250;21;20;BLACKJACK;-10500
+754;250;20;24;Ganhou(Dealer estourou);-10250
+755;250;16;20;Perdeu;-10500
+756;250;20;17;ganhou;-10250
+757;250;23;18;Perdeu (estourou);-10500
+758;250;17;18;Perdeu;-10750
+759;250;18;19;Perdeu;-11000
+760;250;20;21;Perdeu;-11250
+761;250;21;24;Ganhou(Dealer estourou);-11000
+762;250;25;13;Perdeu (estourou);-11250
+763;250;21;21;Empate;-11250
+764;250;17;21;Perdeu;-11500
+765;250;21;20;BLACKJACK;-11125
+766;250;20;19;ganhou;-10875
+767;250;22;19;Perdeu (estourou);-11125
+768;250;16;21;Perdeu;-11375
+769;250;19;20;Perdeu;-11625
+770;250;23;13;Perdeu (estourou);-11875
+771;250;17;25;Ganhou(Dealer estourou);-11625
+772;250;20;17;ganhou;-11375
+773;250;19;19;Empate;-11375
+774;250;21;17;BLACKJACK;-11000
+775;250;19;21;Perdeu;-11250
+776;250;25;10;Perdeu (estourou);-11500
+777;250;23;9;Perdeu (estourou);-11750
+778;250;19;18;ganhou;-11500
+779;250;20;17;ganhou;-11250
+780;250;22;18;Perdeu (estourou);-11500
+781;250;17;24;Ganhou(Dealer estourou);-11250
+782;250;21;19;BLACKJACK;-10875
+783;250;21;17;BLACKJACK;-10500
+784;250;17;21;Perdeu;-10750
+785;250;17;21;Perdeu;-11000
+786;250;17;22;Ganhou(Dealer estourou);-10750
+787;250;20;21;Perdeu;-11000
+788;250;23;12;Perdeu (estourou);-11250
+789;250;18;17;ganhou;-11000
+790;250;21;19;BLACKJACK;-10625
+791;250;20;21;Perdeu;-10875
+792;250;21;20;BLACKJACK;-10500
+793;250;19;20;Perdeu;-10750
+794;250;18;20;Perdeu;-11000
+795;250;16;17;Perdeu;-11250
+796;250;16;19;Perdeu;-11500
+797;250;18;20;Perdeu;-11750
+798;250;18;20;Perdeu;-12000
+799;250;24;13;Perdeu (estourou);-12250
+800;250;23;13;Perdeu (estourou);-12500
+801;250;19;18;ganhou;-12250
+802;250;16;18;Perdeu;-12500
+803;250;16;24;Ganhou(Dealer estourou);-12250
+804;250;17;21;Perdeu;-12500
+805;250;21;20;BLACKJACK;-12125
+806;250;20;20;Empate;-12125
+807;250;18;18;Empate;-12125
+808;250;17;19;Perdeu;-12375
+809;250;23;12;Perdeu (estourou);-12625
+810;250;16;20;Perdeu;-12875
+811;250;20;18;ganhou;-12625
+812;250;24;19;Perdeu (estourou);-12875
+813;250;17;19;Perdeu;-13125
+814;250;21;22;Ganhou(Dealer estourou);-12875
+815;250;20;20;Empate;-12875
+816;250;21;21;Empate;-12875
+817;250;16;19;Perdeu;-13125
+818;250;19;17;ganhou;-12875
+819;250;20;21;Perdeu;-13125
+820;250;18;20;Perdeu;-13375
+821;250;17;20;Perdeu;-13625
+822;250;24;13;Perdeu (estourou);-13875
+823;250;19;22;Ganhou(Dealer estourou);-13625
+824;250;22;15;Perdeu (estourou);-13875
+825;250;25;12;Perdeu (estourou);-14125
+826;250;20;21;Perdeu;-14375
+827;250;21;25;Ganhou(Dealer estourou);-14125
+828;250;20;18;ganhou;-13875
+829;250;19;19;Empate;-13875
+830;250;16;23;Ganhou(Dealer estourou);-13625
+831;250;20;17;ganhou;-13375
+832;250;22;11;Perdeu (estourou);-13625
+833;250;22;12;Perdeu (estourou);-13875
+834;250;16;22;Ganhou(Dealer estourou);-13625
+835;250;24;18;Perdeu (estourou);-13875
+836;250;19;19;Empate;-13875
+837;250;20;21;Perdeu;-14125
+838;250;19;25;Ganhou(Dealer estourou);-13875
+839;250;25;15;Perdeu (estourou);-14125
+840;250;16;25;Ganhou(Dealer estourou);-13875
+841;250;21;19;BLACKJACK;-13500
+842;250;18;24;Ganhou(Dealer estourou);-13250
+843;250;16;20;Perdeu;-13500
+844;250;16;17;Perdeu;-13750
+845;250;18;20;Perdeu;-14000
+846;250;16;21;Perdeu;-14250
+847;250;16;19;Perdeu;-14500
+848;250;19;18;ganhou;-14250
+849;250;18;24;Ganhou(Dealer estourou);-14000
+850;250;17;24;Ganhou(Dealer estourou);-13750
+851;250;18;18;Empate;-13750
+852;250;24;13;Perdeu (estourou);-14000
+853;250;16;20;Perdeu;-14250
+854;250;20;21;Perdeu;-14500
+855;250;20;17;ganhou;-14250
+856;250;23;13;Perdeu (estourou);-14500
+857;250;17;25;Ganhou(Dealer estourou);-14250
+858;250;18;21;Perdeu;-14500
+859;250;24;21;Perdeu (estourou);-14750
+860;250;24;7;Perdeu (estourou);-15000
+861;250;21;24;Ganhou(Dealer estourou);-14750
+862;250;20;17;ganhou;-14500
+863;250;18;19;Perdeu;-14750
+864;250;19;19;Empate;-14750
+865;250;20;20;Empate;-14750
+866;250;18;21;Perdeu;-15000
+867;250;17;22;Ganhou(Dealer estourou);-14750
+868;250;20;17;ganhou;-14500
+869;250;20;17;ganhou;-14250
+870;250;21;17;BLACKJACK;-13875
+871;250;19;17;ganhou;-13625
+872;250;16;21;Perdeu;-13875
+873;250;20;17;ganhou;-13625
+874;250;21;20;BLACKJACK;-13250
+875;250;23;15;Perdeu (estourou);-13500
+876;250;20;22;Ganhou(Dealer estourou);-13250
+877;250;20;20;Empate;-13250
+878;250;16;17;Perdeu;-13500
+879;250;18;20;Perdeu;-13750
+880;250;20;17;ganhou;-13500
+881;250;17;18;Perdeu;-13750
+882;250;25;20;Perdeu (estourou);-14000
+883;250;17;26;Ganhou(Dealer estourou);-13750
+884;250;20;22;Ganhou(Dealer estourou);-13500
+885;250;17;19;Perdeu;-13750
+886;250;23;10;Perdeu (estourou);-14000
+887;250;19;21;Perdeu;-14250
+888;250;19;25;Ganhou(Dealer estourou);-14000
+889;250;22;20;Perdeu (estourou);-14250
+890;250;17;25;Ganhou(Dealer estourou);-14000
+891;250;20;17;ganhou;-13750
+892;250;22;13;Perdeu (estourou);-14000
+893;250;17;20;Perdeu;-14250
+894;250;18;20;Perdeu;-14500
+895;250;20;23;Ganhou(Dealer estourou);-14250
+896;250;25;11;Perdeu (estourou);-14500
+897;250;23;21;Perdeu (estourou);-14750
+898;250;19;23;Ganhou(Dealer estourou);-14500
+899;250;19;17;ganhou;-14250
+900;250;23;13;Perdeu (estourou);-14500
+901;250;21;17;BLACKJACK;-14125
+902;250;20;17;ganhou;-13875
+903;250;17;17;Empate;-13875
+904;250;18;17;ganhou;-13625
+905;250;21;21;Empate;-13625
+906;250;18;20;Perdeu;-13875
+907;250;19;21;Perdeu;-14125
+908;250;18;19;Perdeu;-14375
+909;250;16;20;Perdeu;-14625
+910;250;17;25;Ganhou(Dealer estourou);-14375
+911;250;18;18;Empate;-14375
+912;250;25;16;Perdeu (estourou);-14625
+913;250;20;20;Empate;-14625
+914;250;18;18;Empate;-14625
+915;250;16;18;Perdeu;-14875
+916;250;20;26;Ganhou(Dealer estourou);-14625
+917;250;17;17;Empate;-14625
+918;250;16;23;Ganhou(Dealer estourou);-14375
+919;250;20;23;Ganhou(Dealer estourou);-14125
+920;250;17;20;Perdeu;-14375
+921;250;19;18;ganhou;-14125
+922;250;17;22;Ganhou(Dealer estourou);-13875
+923;250;16;24;Ganhou(Dealer estourou);-13625
+924;250;25;9;Perdeu (estourou);-13875
+925;250;17;24;Ganhou(Dealer estourou);-13625
+926;250;20;19;ganhou;-13375
+927;250;18;22;Ganhou(Dealer estourou);-13125
+928;250;19;23;Ganhou(Dealer estourou);-12875
+929;250;19;21;Perdeu;-13125
+930;250;21;18;BLACKJACK;-12750
+931;250;18;25;Ganhou(Dealer estourou);-12500
+932;250;21;18;BLACKJACK;-12125
+933;250;16;19;Perdeu;-12375
+934;250;19;21;Perdeu;-12625
+935;250;22;15;Perdeu (estourou);-12875
+936;250;19;21;Perdeu;-13125
+937;250;21;22;Ganhou(Dealer estourou);-12875
+938;250;20;22;Ganhou(Dealer estourou);-12625
+939;250;16;17;Perdeu;-12875
+940;250;17;19;Perdeu;-13125
+941;250;24;18;Perdeu (estourou);-13375
+942;250;19;19;Empate;-13375
+943;250;17;20;Perdeu;-13625
+944;250;23;21;Perdeu (estourou);-13875
+945;250;21;25;Ganhou(Dealer estourou);-13625
+946;250;19;26;Ganhou(Dealer estourou);-13375
+947;250;18;22;Ganhou(Dealer estourou);-13125
+948;250;18;19;Perdeu;-13375
+949;250;25;9;Perdeu (estourou);-13625
+950;250;20;23;Ganhou(Dealer estourou);-13375
+951;250;16;24;Ganhou(Dealer estourou);-13125
+952;250;16;25;Ganhou(Dealer estourou);-12875
+953;250;19;19;Empate;-12875
+954;250;25;16;Perdeu (estourou);-13125
+955;250;19;18;ganhou;-12875
+956;250;20;18;ganhou;-12625
+957;250;22;10;Perdeu (estourou);-12875
+958;250;17;26;Ganhou(Dealer estourou);-12625
+959;250;19;17;ganhou;-12375
+960;250;17;17;Empate;-12375
+961;250;20;24;Ganhou(Dealer estourou);-12125
+962;250;19;23;Ganhou(Dealer estourou);-11875
+963;250;19;19;Empate;-11875
+964;250;20;18;ganhou;-11625
+965;250;24;20;Perdeu (estourou);-11875
+966;250;25;18;Perdeu (estourou);-12125
+967;250;16;17;Perdeu;-12375
+968;250;19;17;ganhou;-12125
+969;250;20;24;Ganhou(Dealer estourou);-11875
+970;250;18;18;Empate;-11875
+971;250;16;17;Perdeu;-12125
+972;250;22;14;Perdeu (estourou);-12375
+973;250;17;18;Perdeu;-12625
+974;250;18;19;Perdeu;-12875
+975;250;19;18;ganhou;-12625
+976;250;22;19;Perdeu (estourou);-12875
+977;250;25;13;Perdeu (estourou);-13125
+978;250;20;21;Perdeu;-13375
+979;250;18;17;ganhou;-13125
+980;250;18;25;Ganhou(Dealer estourou);-12875
+981;250;18;17;ganhou;-12625
+982;250;23;11;Perdeu (estourou);-12875
+983;250;19;19;Empate;-12875
+984;250;17;23;Ganhou(Dealer estourou);-12625
+985;250;19;22;Ganhou(Dealer estourou);-12375
+986;250;25;14;Perdeu (estourou);-12625
+987;250;16;22;Ganhou(Dealer estourou);-12375
+988;250;20;22;Ganhou(Dealer estourou);-12125
+989;250;16;17;Perdeu;-12375
+990;250;19;20;Perdeu;-12625
+991;250;20;18;ganhou;-12375
+992;250;20;17;ganhou;-12125
+993;250;24;18;Perdeu (estourou);-12375
+994;250;20;20;Empate;-12375
+995;250;21;22;Ganhou(Dealer estourou);-12125
+996;250;22;16;Perdeu (estourou);-12375
+997;250;21;19;BLACKJACK;-12000
+998;250;19;20;Perdeu;-12250
+999;250;16;22;Ganhou(Dealer estourou);-12000
+1000;250;20;24;Ganhou(Dealer estourou);-11750
