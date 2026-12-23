@@ -1,6 +1,6 @@
 {
-  "nome": "Blackjack Simulator & CSV Exporter",
-  "resumo": "Simulates a BlackJack game, transforms some of the data into a .csv where you can do your own analysis",
-  "tecnologias": ["Java", "CSV", "Data Analysis", "R", "Python"],
-  "video": ".portfolio/cassino.mp4"
+  "titulo": "Projeto Cassino",
+  "stack": "Java, Python & R",
+  "resumo": "Simulador de Blackjack desenvolvido em Java com orientação a objetos, que exporta os dados das rodadas para arquivos .csv e integra um script em Python para análise estatística dos resultados.",
+  "youtube": "https://youtu.be/sLP-d0tmTp8"
 }
